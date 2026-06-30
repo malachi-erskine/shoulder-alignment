@@ -35,7 +35,7 @@ A production-grade computer vision system that fine-tunes a ResNet50 CNN on AWS 
 
 ## Problem Framing
 
-In automated photo ID processing, providing real-time feedback to users is critical for improving submission quality and preventing downstream friction. While a high-accuracy general classifier was already deployed to handle the final automated pass/fail review decision, users often lacked specific, actionable insight into why a photo was rejected. This project addresses a key component of that feedback loop: identifying and informing users of poor shoulder alignment.
+In automated photo ID processing, providing real-time feedback to users is critical for improving submission quality and preventing downstream friction. While a high-accuracy general classifier was already deployed to handle the final automated pass/fail review decision, users lacked specific, actionable insight into why a photo was rejected. This project addresses a key component of that feedback loop: identifying and informing users of poor shoulder alignment.
 
 Automating this specific educational gate introduces a unique challenge: "acceptable" alignment is inherently subjective, causing significant label noise across different customers and datasets. To resolve this ambiguity, this project reframes a traditionally binary classification task into a continuous regression problem. Instead of forcing a rigid threshold during training, the model outputs a continuous alignment score bounded between $0$ and $1$, smoothing out label noise and allowing for dynamic, customer-specific thresholds.
 
